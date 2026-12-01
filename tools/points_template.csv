@@ -1,0 +1,14 @@
+# Starter list. Replace the coordinates and heights with your own checked values.
+# ref_m = the height you trust (OS trig pillar / summit height). old_m = what the old feed returned (optional; or use --old-url).
+# IMPORTANT: the coordinates below are approximate, from memory, and hill summits are sharp, so
+# 50-100 m of position error can move the reading by several metres. For a fair test use the
+# summit/trig pillar coordinates from the OS map, and add flat-ground points (reservoir levels, road
+# junctions, car parks) where the true height is easy to check.
+name,lat,lon,ref_m,old_m
+Ben Nevis,56.79685,-5.00354,1345,
+Scafell Pike,54.45420,-3.21160,978,
+Snowdon (Yr Wyddfa),53.06850,-4.07630,1085,
+Helvellyn,54.52750,-3.01640,950,
+Pen y Fan,51.88380,-3.43690,886,
+Ben Macdui,57.07040,-3.66910,1309,
+Bamburgh area,55.89184,-1.58264,,
